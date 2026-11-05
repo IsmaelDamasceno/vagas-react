@@ -1,5 +1,6 @@
+import { Link } from "react-router";
 
-export default function Card({ empresa, cargo, salario, modelo, publicada }) {
+export default function Card({ id, empresa, cargo, salario, modelo, publicada }) {
     return (
         <div className="card">
             <div className="card__avatar">
@@ -13,7 +14,7 @@ export default function Card({ empresa, cargo, salario, modelo, publicada }) {
             </div>
             <div className="card__actions">
                 <span>{publicada}</span>
-                <a href="">candidatar-se</a>
+                <Link to={`/vagas/${id}`}>candidatar-se</Link>
             </div>
         </div>
     );
