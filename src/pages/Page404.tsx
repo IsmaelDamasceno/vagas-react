@@ -4,21 +4,15 @@ import teapot from '../assets/teapot.svg';
 
 export default function Page404() {
     return (
-        <div style={{
-            display: 'flex',
-            justifyContent: 'center',
-            alignItems: 'center',
-            flexDirection: 'column',
-            height: '100%'
-        }}>
-            <h1>418</h1>
-            <p>teapot</p>
+        <div className='not-found'>
+            <h1 className='not-found__title'>404</h1>
+            <h2 className='not-found__subtitle'>Página Não Encontrada</h2>
             <img src={teapot} alt="teapot" style={{
                 width: '8rem',
                 height: '8rem',
                 padding: '1rem'
             }} />
-            <Link to="/home">Voltar</Link>
+            <Link className='btn' to="/home">Voltar</Link>
         </div>
     );
 }

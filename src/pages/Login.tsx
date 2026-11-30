@@ -7,7 +7,7 @@ export default function Login() {
     const [ password, setPassword ] = useState("");
     const navigate = useNavigate();
 
-    const handleSubmit = (e) => {
+    const handleSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
         e.preventDefault();
         setEmail("");
         setPassword("");
@@ -18,13 +18,13 @@ export default function Login() {
     };
 
     return (
-        <form onSubmit={handleSubmit}>
-            <h3>Login</h3>
+        <form onSubmit={handleSubmit} className="login">
+            <h3 className="login__title">Bem Vindo de Volta!</h3>
             <label htmlFor="email">Email</label>
             <input required type="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="email" />
             <label htmlFor="email">Senha</label>
             <input required type="password" value={password} onChange={e => setPassword(e.target.value)} placeholder="senha" />
-            <button type="submit">Entrar</button>
+            <button type="submit" className="btn">Entrar</button>
         </form>
     );
 }
