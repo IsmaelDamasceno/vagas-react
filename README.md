@@ -1,16 +1,17 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# OpenBoard
 
-Currently, two official plugins are available:
+Grupo: Ismael Damasceno
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Melhorias de design
 
-## React Compiler
+- Melhora no design da tela de login, espaçando melhor cada campo, alinhando ao centro para melhor legibilidade, adicionando destaque ao botão de logar para ficar consistente com o resto dos botões do site
+- Na tela home o card de vaga foi feito inteiramente clicável, com cursor pointer, e efeito de hover com box-shadow, translate-y, para interação mais legível e mais fácil.
+- Na tela de 404 melhor alinhamento e posicionamento dos itens
+- Na tela de detalhes da vaga, cada campo foi colocado em um card postos em uma grade com ícones para melhor organização.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Melhorias de funcionalidade
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Atualizando projeto para typescript para melhor integração de tipos e qualidade de desenvolvimento
+- Adicionando children no header para não renderizar o botão de cadastrar vaga a não ser na home
+- Generalizando algumas classes para utlizar em outras páginas
