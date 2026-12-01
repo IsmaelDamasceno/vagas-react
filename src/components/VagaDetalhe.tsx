@@ -1,6 +1,14 @@
 import { useParams } from "react-router";
 import { vagaCards } from "../data/vagas";
+import Header from "./Header";
+import Footer from "./Footer";
+import { JobFieldCard } from "./JobFieldCard";
 
+import clock from '../assets/clock.svg';
+import layers from '../assets/layers.svg';
+import briefcase from '../assets/briefcase.svg';
+import money from '../assets/money.svg';
+import mapPin from '../assets/map-pin.svg';
 
 export default function VagaDetalhe() {
 
@@ -15,21 +23,54 @@ export default function VagaDetalhe() {
         );
     }
 
-    return (
-        <div>
-            <h1>Detalhes da Vaga</h1>
-            <p>Informações sobre a vaga </p>
+    const candidatar = () => {
+        alert("Candidatado com sucesso!");
+    };
 
-            <h4>Cargo:</h4>
-            <p>{vaga.cargo}</p>
-            <h4>Salário:</h4>
-            <p>{vaga.salario}</p>
-            <h4>Modelo:</h4>
-            <p>{vaga.modelo}</p>
-            <h4>Área:</h4>
-            <p>{vaga.area}</p>
-            <h4>Publicada há:</h4>
-            <p>{vaga.publicada}</p>
-        </div>
+    return (
+        <div className="vaga-det">
+            <Header />
+            <div className="vaga-det__content">
+                <h1>{vaga.empresa} - {vaga.cargo}</h1>
+                <h2>Detalhes da vaga</h2>
+
+                <p>{vaga.descricao}</p>
+
+                <div className="vaga-det__blocks">
+                    <JobFieldCard
+                        title="Cargo"
+                        icon={briefcase}
+                        value={vaga.cargo}
+                    />
+
+                    <JobFieldCard
+                        title="Salário"
+                        icon={money}
+                        value={vaga.salario}
+                    />
+
+                    <JobFieldCard
+                        title="Modelo"
+                        icon={mapPin}
+                        value={vaga.modelo}
+                    />
+
+                    <JobFieldCard
+                        title="Área"
+                        icon={layers}
+                        value={vaga.area}
+                    />
+
+                    <JobFieldCard
+                        title="Publicada há"
+                        icon={clock}
+                        value={vaga.publicada}
+                    />
+                </div>
+
+                <button className="btn" onClick={candidatar}>Candidatar-se</button>
+            </div >
+            <Footer />
+        </div >
     );
 }
