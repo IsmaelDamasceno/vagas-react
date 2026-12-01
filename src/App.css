@@ -243,17 +243,20 @@ footer {
     font-size: 2rem;
 }
 
-form.login {
+form {
     width: 40%;
     height: 100%;
     display: flex;
     margin: auto;
     flex-direction: column;
     justify-content: center;
-    gap: 1rem;
 }
 
-form h3.login__title {
+form input, select {
+    margin-bottom: 1rem;
+}
+
+form h3.form__title {
     font-size: 2rem;
     text-align: center;
 }

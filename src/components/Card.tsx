@@ -22,7 +22,7 @@ export default function Card({ id, empresa, cargo, salario, modelo, publicada }:
             <div className="card__actions">
                 <span>{publicada}</span>
                 <Link to={`/vagas/${id}`}>candidatar-se</Link>
-            </div>
+            </div>  
         </div>
     );
 }

@@ -11,15 +11,12 @@ export default function Login() {
         e.preventDefault();
         setEmail("");
         setPassword("");
-
-        console.log(email);
-        console.log(password);
         navigate("/home");
     };
 
     return (
-        <form onSubmit={handleSubmit} className="login">
-            <h3 className="login__title">Bem Vindo de Volta!</h3>
+        <form onSubmit={handleSubmit}>
+            <h3 className="form__title">Bem Vindo de Volta!</h3>
             <label htmlFor="email">Email</label>
             <input required type="email" value={email} onChange={e => setEmail(e.target.value)} placeholder="email" />
             <label htmlFor="email">Senha</label>
