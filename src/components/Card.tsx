@@ -1,16 +1,23 @@
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 
-export default function Card({ id, empresa, cargo, salario, modelo, publicada }) {
+import { type VagaCard } from '../data/vagas';
+
+export default function Card({ id, empresa, cargo, salario, modelo, publicada }: VagaCard) {
+
+    const navigate = useNavigate();
+
     return (
-        <div className="card">
+        <div className="card" onClick={() => navigate(`/vaga/${id}`)}>
             <div className="card__avatar">
-                {empresa.at(0).toUpperCase()}
+                {empresa.charAt(0).toUpperCase()}
             </div>
             <div className="card__text">
                 <p>{empresa}</p>
                 <h3 className="card__title">{cargo}</h3>
-                <span className="card__badge">{salario}</span>
-                <span className="card__badge">{modelo}</span>
+                <div className="badge-list">
+                    <span className="badge-list__badge">{salario}</span>
+                    <span className="badge-list__badge">{modelo}</span>
+                </div>
             </div>
             <div className="card__actions">
                 <span>{publicada}</span>

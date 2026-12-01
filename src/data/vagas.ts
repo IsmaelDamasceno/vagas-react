@@ -28,3 +28,5 @@ export const vagaCards = [
         publicada: '2h',
     },
 ];
+
+export type VagaCard = typeof vagaCards[number];

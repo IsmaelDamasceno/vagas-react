@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -14,12 +14,14 @@ body {
     background-color: #fafaf9;
 }
 
-html, body, #root {
+html,
+body,
+#root {
     height: 100%;
 }
 
 header,
-footer{
+footer {
     display: flex;
     justify-content: space-between;
 
@@ -28,7 +30,7 @@ footer{
     border: 1px solid #e5e5e3;
 }
 
-.btn{
+.btn {
     background-color: #111111;
     color: #ffffff;
     font-size: 14px;
@@ -39,69 +41,69 @@ footer{
     cursor: pointer;
 }
 
-.btn:hover{
+.btn:hover {
     background-color: #333333;
 }
 
-.cta{
+.cta {
     padding: 24px 32px;
     font-size: 18px;
 }
 
-.hero{
+.hero {
     text-align: center;
     padding: 100px 24px;
 }
 
-.hero h2{
+.hero h2 {
     font-size: 48px;
     margin-bottom: 20px;
 }
 
-.hero p{
+.hero p {
     margin: 20px auto;
 }
 
-.conteudo{
+.conteudo {
     display: flex;
     flex-direction: row-reverse;
 
     padding: 20px 40px;
 }
 
-.conteudo main{
+.conteudo main {
     width: 100%;
     padding: 8px;
 }
 
-.conteudo aside{
+.conteudo aside {
     width: 300px;
     padding: 8px;
 }
 
-.conteudo__header{
+.conteudo__header {
     display: flex;
     justify-content: space-between;
     padding: 16px 0;
 }
 
-.conteudo__filter{
+.conteudo__filter {
     display: flex;
     flex-direction: column;
     padding: 20px 0;
 }
 
-.conteudo__filter p{
+.conteudo__filter p {
     padding-bottom: 16px;
     font-size: 12px;
     font-weight: bold;
 }
 
-.conteudo__filter label{
+.conteudo__filter label {
     padding: 8px;
 }
 
-.form__input{
+.form__input {
     padding: 12px 20px;
     font-size: 14px;
     font-weight: bold;
@@ -109,12 +111,12 @@ footer{
     border-radius: 8px;
 }
 
-.depoimentos{
+.depoimentos {
     display: flex;
     justify-content: center;
 }
 
-.card{
+.card {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -123,9 +125,18 @@ footer{
     background-color: #ffffff;
     border: 1px solid #e5e5e3;
     border-radius: 8px;
+    cursor: pointer;
 }
 
-.card__avatar{
+.card:hover {
+    background-color: white;
+    box-shadow: 13px 9px 39px -5px rgba(0, 0, 0, 0.13);
+    -webkit-box-shadow: 13px 9px 39px -5px rgba(0, 0, 0, 0.13);
+    -moz-box-shadow: 13px 9px 39px -5px rgba(0, 0, 0, 0.13);
+    transition: .15s;
+}
+
+.card__avatar {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -136,71 +147,76 @@ footer{
     border-radius: 6px;
 }
 
-.card__avatar--grey{
+.card__avatar--grey {
     background-color: #dddddd;
     color: #333333;
 }
 
-.card__text{
+.card__text {
     flex-grow: 1;
     padding: 0 16px;
 }
 
-.card__badge{
-    padding: 4px 8px;
+.badge-list {
+    display: flex;
+    column-gap: 0.5rem;
+}
+
+.badge-list__badge {
+    padding: .25rem .5rem;
     background-color: #dddddd;
-    border-radius: 4px;
+    border-radius: .75rem;
     color: #666666;
 }
 
-.card__title{
-    padding:4px 0 16px 0;
+.card__title {
+    padding: 4px 0 16px 0;
 }
 
-.card__actions{
+.card__actions {
     display: flex;
     flex-direction: column;
     align-items: end;
 }
 
-.alert{
+.alert {
     display: none;
     padding: 6px;
     background-color: red;
     border-radius: 6px;
 }
 
-@media (max-width: 768px){
-   aside{
-    display: none;
-   }
-   
-   .conteudo__header,
-   .card{
-    flex-direction: column;
-   }
+@media (max-width: 768px) {
+    aside {
+        display: none;
+    }
 
-   .card{
-    align-items: start;
-   }
+    .conteudo__header,
+    .card {
+        flex-direction: column;
+    }
 
-   .card__text{
-    padding: 16px 0;
-   }
+    .card {
+        align-items: start;
+    }
 
-   .card__actions{
-    width: 100%;
-    margin-top: 8px;
-    padding-top: 8px;
-    flex-direction: row-reverse;
-    justify-content: space-between;
-    border-top: 1px solid #e5e5e3;
-   }
+    .card__text {
+        padding: 16px 0;
+    }
 
-   header{
-    position: sticky;
-    top: 0;
-   }
+    .card__actions {
+        width: 100%;
+        margin-top: 8px;
+        padding-top: 8px;
+        flex-direction: row-reverse;
+        justify-content: space-between;
+        border-top: 1px solid #e5e5e3;
+    }
+
+    header {
+        position: sticky;
+        top: 0;
+    }
 
 }
 
