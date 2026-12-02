@@ -6,7 +6,7 @@ export default function News() {
     const [error, setError] = useState('');
     const [success, setSuccess] = useState('');
 
-    function handleSubmitClick(e) {
+    function handleSubmitClick(e: React.MouseEvent<HTMLButtonElement, MouseEvent>) {
         e.preventDefault();
 
         if (!email.includes('@')) {
