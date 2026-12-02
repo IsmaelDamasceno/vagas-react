@@ -5,6 +5,7 @@ import Footer from "./Footer";
 import { JobFieldCard } from "./JobFieldCard";
 
 import clock from '../assets/clock.svg';
+import file from '../assets/file.svg';
 import layers from '../assets/layers.svg';
 import briefcase from '../assets/briefcase.svg';
 import money from '../assets/money.svg';
@@ -59,6 +60,12 @@ export default function VagaDetalhe() {
                         title="Área"
                         icon={layers}
                         value={vaga.area}
+                    />
+
+                    <JobFieldCard
+                        title="Contratação"
+                        icon={file}
+                        value={vaga.contratacao}
                     />
 
                     <JobFieldCard

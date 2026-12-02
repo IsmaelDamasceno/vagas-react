@@ -10,6 +10,7 @@ export const PublicarVaga = () => {
     const [model, setModel] = useState("");
     const [description, setDescription] = useState("");
     const [area, setArea] = useState("");
+    const [hireType, setHireType] = useState('');
 
     const handleSubmit = (e: React.SubmitEvent<HTMLFormElement>) => {
         e.preventDefault();
@@ -87,6 +88,18 @@ export const PublicarVaga = () => {
                     placeholder="Ex: Marketing"
                 />
 
+                <label htmlFor="hireType">Tipo da contratação</label>
+                <select
+                    id="hireType"
+                    required
+                    value={hireType}
+                    onChange={e => setHireType(e.target.value)}
+                >
+                    <option value="" disabled>Selecione o tipo da contratação</option>
+                    <option value="Efetivo">Efetivo</option>
+                    <option value="Estágio">Estágio</option>
+                </select>
+
                 <label htmlFor="description">Descrição</label>
                 <textarea
                     id="description"
@@ -94,7 +107,7 @@ export const PublicarVaga = () => {
                     value={description}
                     onChange={e => setDescription(e.target.value)}
                     placeholder="Descreva as responsabilidades e requisitos da vaga..."
-                    rows={5}
+                    rows={3}
                 />
 
                 <button type="submit" className="btn">
