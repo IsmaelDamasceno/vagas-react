@@ -28,7 +28,7 @@ export default function Vagas() {
             <main>
                 <div className="conteudo__header">
                     <h2>Últimas vagas</h2>
-                    <span>7 vagas - atualizado agora</span>
+                    <span>Exibindo {finalVagaCards.length} de {vagaCards.length} vagas</span>
                 </div>
 
                 {finalVagaCards.map((v) => (<Card {...v} key={v.id} />))}
