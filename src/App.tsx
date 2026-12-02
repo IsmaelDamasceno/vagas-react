@@ -1,4 +1,5 @@
 import { Route, Routes } from 'react-router'
+import './tailwind-preflight.css'
 import './App.css'
 import Home from './pages/Home'
 import Login from './pages/Login'

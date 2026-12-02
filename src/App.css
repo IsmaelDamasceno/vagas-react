@@ -14,6 +14,12 @@ body {
     background-color: #fafaf9;
 }
 
+input, select {
+    border: 1px solid #c1c1c1;
+    padding: 0.15rem 0.25rem;
+    border-radius: 0.5rem;
+}
+
 html,
 body,
 #root {
@@ -32,6 +38,10 @@ footer {
     padding: 16px 40px;
     background-color: #ffffff;
     border: 1px solid #e5e5e3;
+}
+
+button {
+    cursor: pointer;
 }
 
 .btn {
@@ -296,4 +306,17 @@ form h3.form__title {
     display: grid;
     grid-template-columns: auto auto auto;
     gap: 1rem;
+}
+
+.empty-state {
+    width: 100%;
+    padding: 5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.empty-state__icon {
+    width: 10%;
+    min-width: 4rem;
+    height: auto;
 }

@@ -2,6 +2,7 @@ import Card from "./Card";
 import { vagaCards } from '../data/vagas';
 import { VagaFilter, type FilterItem } from "./VagaFilter";
 import { useMemo, useState } from "react";
+import { VagaListEmptyState } from "./VagaListEmptyState";
 
 export default function Vagas() {
 
@@ -23,6 +24,12 @@ export default function Vagas() {
         return acc;
     }, [modelo, tipoContrat, area]);
 
+    const clearFilters = () => {
+        setTipoContrat([]);
+        setModelo([]);
+        setArea([]);
+    };
+
     return (
         <>
             <main>
@@ -31,13 +38,13 @@ export default function Vagas() {
                     <span>Exibindo {finalVagaCards.length} de {vagaCards.length} vagas</span>
                 </div>
 
-                {finalVagaCards.map((v) => (<Card {...v} key={v.id} />))}
+                {finalVagaCards.length > 0 ? finalVagaCards.map((v) => (<Card {...v} key={v.id} />)) : <VagaListEmptyState onClick={clearFilters} />}
             </main>
 
             <aside>
                 <div className="conteudo__header">
                     <h3>Filtros</h3>
-                    <a id="btn-limpar" href="">limpar</a>
+                    <button type="button" onClick={clearFilters}>limpar</button>
                 </div>
 
                 <div className="alert">
